@@ -1,4 +1,4 @@
-##Machine Learning and Marginalia in Early Modern English Print
+## Machine Learning and Marginalia in Early Modern English Print
 
 Marginalia—notes and markings made by hand in the margins of a page—abound
 in the millions of images of pages of print materials held in large-scale digital collections
